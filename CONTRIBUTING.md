@@ -4,7 +4,7 @@ All original source files in this repository are licensed under the GNU Affero G
 
 ## Contributor License Agreement
 
-Contributions require acceptance of the [Core Labs Contributor License Agreement](https://core.onl/cla/) (draft pending legal review), which assigns copyright and grants patent rights in each contribution to **Manoel Augusto de Souza Serafim**.
+Contributions require acceptance of the [Core Labs Contributor License Agreement](https://core.onl/cla/), which assigns copyright and patent rights in each contribution to **Manoel Augusto de Souza Serafim**.
 
 Include the following verbatim line in the pull request description or in a pull request comment authored by you:
 

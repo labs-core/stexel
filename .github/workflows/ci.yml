@@ -1,0 +1,37 @@
+# Copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build and roundtrip test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc make
+      - name: Build
+        run: |
+          mkdir -p build bin
+          make
+      - name: Roundtrip embed/extract test
+        run: |
+          ./bin/exfilter --mode hide img_samples/canary.bmp utils/files/smallfile build/out.bmp
+          ./bin/exfilter --mode show build/out.bmp build/recovered.bin
+          cmp utils/files/smallfile build/recovered.bin
