@@ -50,3 +50,43 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# Build outputs
+build/
+bin/
+
+# Python caches and bytecode (embed absolute host paths)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editor, IDE, and language-server state
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cache/
+.clangd/
+compile_commands.json
+
+# OS and host metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+*:Zone.Identifier
+
+# Local logs, temporary files, and environment secrets
+*.log
+*.tmp
+.env
+.env.*

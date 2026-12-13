@@ -4,15 +4,7 @@ All original source files in this repository are licensed under the GNU Affero G
 
 ## Contributor License Agreement
 
-Contributions require acceptance of the [Core Labs Contributor License Agreement](https://core.onl/cla/), which assigns copyright and patent rights in each contribution to **Manoel Augusto de Souza Serafim**.
-
-Include the following verbatim line in the pull request description or in a pull request comment authored by you:
-
-```text
-I have read the Core Labs CLA (https://core.onl/cla/) and assign all copyright and grant all patent rights in this contribution to Manoel Augusto de Souza Serafim.
-```
-
-An automated workflow (`.github/workflows/cla-check.yml`) validates this statement on every pull request.
+Committing or submitting a contribution to this repository constitutes binding acceptance of the [Core Labs Contributor Assignment Agreement](https://core.onl/cla/), which assigns copyright and patent rights in each contribution to **Manoel Augusto de Souza Serafim**.
 
 ## Source File Headers
 
