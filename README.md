@@ -1,5 +1,9 @@
 # stexel
 
+[![CI](https://github.com/labs-core/stexel/actions/workflows/ci.yml/badge.svg)](https://github.com/labs-core/stexel/actions/workflows/ci.yml)
+![Standard](https://img.shields.io/badge/C-GCC%20C-blue)
+![License](https://img.shields.io/badge/license-AGPL--3.0--or--later-green)
+
 Adaptive BMP steganography library and CLI (`exfilter`) in C.
 
 ## Purpose
